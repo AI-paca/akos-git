@@ -1,4 +1,4 @@
-bbb
+aaabbb
 a2b2
 aaabbb
 ababab
